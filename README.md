@@ -1,94 +1,183 @@
-Habla Ingles 
+# Habla Fluido: aprende inglés con un tutor de IA
 
-![Habla1](img/Habla1.png)
-![Habla2](img/Habla2.png)
-![Habla3](img/Habla3.png)
-![Habla4](img/Habla4.png)
-![Habla5](img/Habla5.png)
-![Habla6](img/Habla6.png)
-![Habla7](img/Habla7.png)
-![Habla8](img/Habla8.png)
-![Habla9](img/Habla9.png)
-![Habla10](img/Habla10.png)
-![Habla11](img/Habla11.png)
-![Habla12](img/Habla12.png)
-![Habla13](img/Habla13.png)
-![Habla14](img/Habla14.png)
-![Habla15](img/Habla15.png)
-![Habla16](img/Habla16.png)
-![Habla17](img/Habla17.png)
-![Habla18](img/Habla18.png)
-![Habla19](img/Habla19.png)
-![Habla20](img/Habla20.png)
-![Habla21](img/Habla21.png)
-![Habla22](img/Habla22.png)
-![Habla23](img/Habla23.png)
-![Habla24](img/Habla24.png)
-![Habla25](img/Habla25.png)
-![Habla26](img/Habla26.png)
-![Habla27](img/Habla27.png)
-![Habla28](img/Habla28.png)
-![Habla29](img/Habla29.png)
-![Habla30](img/Habla30.png)
-![Habla31](img/Habla31.png)
-![Habla32](img/Habla32.png)
-![Habla33](img/Habla33.png)
-![Habla34](img/Habla34.png)
-![Habla35](img/Habla35.png)
-![Habla36](img/Habla36.png)
-![Habla37](img/Habla37.png)
-![Habla38](img/Habla38.png)
-![Habla39](img/Habla39.png)
-![Habla40](img/Habla40.png)
-![Habla41](img/Habla41.png)
-![Habla42](img/Habla42.png)
-![Habla43](img/Habla43.png)
-![Habla44](img/Habla44.png)
-![Habla45](img/Habla45.png)
-![Habla46](img/Habla46.png)
-![Habla47](img/Habla47.png)
-![Habla48](img/Habla48.png)
-![Habla49](img/Habla49.png)
-![Habla50](img/Habla50.png)
-![Habla51](img/Habla51.png)
-![Habla52](img/Habla52.png)
-![Habla53](img/Habla53.png)
-![Habla54](img/Habla54.png)
-![Habla55](img/Habla55.png)
-![Habla56](img/Habla56.png)
-![Habla57](img/Habla57.png)
-![Habla58](img/Habla58.png)
-![Habla59](img/Habla59.png)
-![Habla60](img/Habla60.png)
-![Habla61](img/Habla61.png)
-![Habla62](img/Habla62.png)
-![Habla63](img/Habla63.png)
-![Habla64](img/Habla64.png)
-![Habla65](img/Habla65.png)
-![Habla66](img/Habla66.png)
-![Habla67](img/Habla67.png)
-![Habla68](img/Habla68.png)
-![Habla69](img/Habla69.png)
-![Habla70](img/Habla70.png)
-![Habla71](img/Habla71.png)
-![Habla72](img/Habla72.png)
-![Habla73](img/Habla73.png)
-![Habla74](img/Habla74.png)
-![Habla75](img/Habla75.png)
-![Habla76](img/Habla76.png)
-![Habla77](img/Habla77.png)
-![Habla78](img/Habla78.png)
-![Habla79](img/Habla79.png)
-![Habla80](img/Habla80.png)
-![Habla81](img/Habla81.png)
-![Habla82](img/Habla82.png)
-![Habla83](img/Habla83.png)
-![Habla84](img/Habla84.png)
-![Habla85](img/Habla85.png)
-![Habla86](img/Habla86.png)
-![Habla87](img/Habla87.png)
-![Habla88](img/Habla88.png)
-![Habla89](img/Habla89.png)
-![Habla90](img/Habla90.png)
-![Habla91](img/Habla91.png)
-![Habla92](img/Habla92.png)
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**🟢 Verde** — `lib/dominio/reglas.dart`
+
+![🟢 Verde lib/dominio/reglas.dart](./img/01_verde_reglas.png)
+
+**🟢 Verde** — `lib/dominio/reglas.dart`
+
+![🟢 Verde lib/dominio/reglas.dart](./img/02_verde_reglas.png)
+
+**🟢 Verde** — `lib/dominio/nivel.dart`
+
+![🟢 Verde lib/dominio/nivel.dart](./img/03_verde_nivel.png)
+
+**🟢 Verde** — `lib/dominio/excepciones.dart`
+
+![🟢 Verde lib/dominio/excepciones.dart](./img/04_verde_excepciones.png)
+
+**🔴 Rojo** — `test/comparador_test.dart`
+
+![🔴 Rojo test/comparador_test.dart](./img/05_rojo_comparador_test.png)
+
+**🟢 Verde** — `lib/dominio/comparador.dart`
+
+![🟢 Verde lib/dominio/comparador.dart](./img/06_verde_comparador.png)
+
+**🔴 Rojo** — `test/repaso_progreso_test.dart`
+
+![🔴 Rojo test/repaso_progreso_test.dart](./img/07_rojo_repaso_progreso_test.png)
+
+**🟢 Verde** — `lib/dominio/repaso.dart`
+
+![🟢 Verde lib/dominio/repaso.dart](./img/08_verde_repaso.png)
+
+**🟢 Verde** — `lib/dominio/progreso.dart`
+
+![🟢 Verde lib/dominio/progreso.dart](./img/09_verde_progreso.png)
+
+**🟢 Verde** — `lib/dominio/plan_diario.dart`
+
+![🟢 Verde lib/dominio/plan_diario.dart](./img/10_verde_plan_diario.png)
+
+**🟢 Verde** — `lib/dominio/plan_diario.dart`
+
+![🟢 Verde lib/dominio/plan_diario.dart](./img/11_verde_plan_diario.png)
+
+**🟢 Verde** — `lib/dominio/frase.dart`
+
+![🟢 Verde lib/dominio/frase.dart](./img/12_verde_frase.png)
+
+**🟢 Verde** — `lib/dominio/lectura.dart`
+
+![🟢 Verde lib/dominio/lectura.dart](./img/13_verde_lectura.png)
+
+**🟢 Verde** — `lib/dominio/tutor.dart`
+
+![🟢 Verde lib/dominio/tutor.dart](./img/14_verde_tutor.png)
+
+**🟢 Verde** — `lib/dominio/voz.dart`
+
+![🟢 Verde lib/dominio/voz.dart](./img/15_verde_voz.png)
+
+**🟢 Verde** — `lib/dominio/almacen.dart`
+
+![🟢 Verde lib/dominio/almacen.dart](./img/16_verde_almacen.png)
+
+**🔴 Rojo** — `proxy/test/proxy.test.js`
+
+![🔴 Rojo proxy/test/proxy.test.js](./img/17_rojo_proxy.test.png)
+
+**🟢 Verde** — `proxy/test/proxy.test.js`
+
+![🟢 Verde proxy/test/proxy.test.js](./img/18_verde_proxy.test.png)
+
+**🟢 Verde** — `proxy/test/proxy.test.js`
+
+![🟢 Verde proxy/test/proxy.test.js](./img/19_verde_proxy.test.png)
+
+**🟢 Verde** — `proxy/test/proxy.test.js`
+
+![🟢 Verde proxy/test/proxy.test.js](./img/20_verde_proxy.test.png)
+
+**🟢 Verde** — `lib/datos/tutor_simulado.dart`
+
+![🟢 Verde lib/datos/tutor_simulado.dart](./img/21_verde_tutor_simulado.png)
+
+**🟢 Verde** — `test/tutor_test.dart`
+
+![🟢 Verde test/tutor_test.dart](./img/22_verde_tutor_test.png)
+
+**🟢 Verde** — `lib/datos/tutor_http.dart`
+
+![🟢 Verde lib/datos/tutor_http.dart](./img/23_verde_tutor_http.png)
+
+**🟢 Verde** — `lib/datos/tutor_http.dart`
+
+![🟢 Verde lib/datos/tutor_http.dart](./img/24_verde_tutor_http.png)
+
+**🟢 Verde** — `lib/datos/voz_real.dart`
+
+![🟢 Verde lib/datos/voz_real.dart](./img/25_verde_voz_real.png)
+
+**🟢 Verde** — `lib/datos/voz_simulada.dart`
+
+![🟢 Verde lib/datos/voz_simulada.dart](./img/26_verde_voz_simulada.png)
+
+**🟢 Verde** — `test/vms_test.dart`
+
+![🟢 Verde test/vms_test.dart](./img/27_verde_vms_test.png)
+
+**🟢 Verde** — `lib/presentacion/vm/aprendizaje_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/aprendizaje_vm.dart](./img/28_verde_aprendizaje_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/pronunciacion_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/pronunciacion_vm.dart](./img/29_verde_pronunciacion_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/dictado_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/dictado_vm.dart](./img/30_verde_dictado_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/lectura_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/lectura_vm.dart](./img/31_verde_lectura_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/escritura_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/escritura_vm.dart](./img/32_verde_escritura_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/conversacion_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/conversacion_vm.dart](./img/33_verde_conversacion_vm.png)
+
+**🟢 Verde** — `lib/presentacion/vm/repaso_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/repaso_vm.dart](./img/34_verde_repaso_vm.png)
+
+**🟢 Verde** — `lib/datos/almacen_avance.dart`
+
+![🟢 Verde lib/datos/almacen_avance.dart](./img/35_verde_almacen_avance.png)
+
+**🟢 Verde** — `lib/main.dart`
+
+![🟢 Verde lib/main.dart](./img/36_verde_main.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/inicio.dart`
+
+![🟢 Verde lib/presentacion/pantallas/inicio.dart](./img/37_verde_inicio.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/conversacion.dart`
+
+![🟢 Verde lib/presentacion/pantallas/conversacion.dart](./img/38_verde_conversacion.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/practica.dart`
+
+![🟢 Verde lib/presentacion/pantallas/practica.dart](./img/39_verde_practica.png)
+
+**🟢 Verde** — `lib/presentacion/vm/lectura_vm.dart`
+
+![🟢 Verde lib/presentacion/vm/lectura_vm.dart](./img/40_verde_lectura_vm.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/practica.dart`
+
+![🟢 Verde lib/presentacion/pantallas/practica.dart](./img/41_verde_practica.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/conversacion.dart`
+
+![🟢 Verde lib/presentacion/pantallas/conversacion.dart](./img/42_verde_conversacion.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/repaso.dart`
+
+![🟢 Verde lib/presentacion/pantallas/repaso.dart](./img/43_verde_repaso.png)
+
+**🟢 Verde** — `lib/presentacion/pantallas/repaso.dart`
+
+![🟢 Verde lib/presentacion/pantallas/repaso.dart](./img/44_verde_repaso.png)
